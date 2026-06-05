@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tetris</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <main>
+    <h1>Tetris</h1>
+    <div class="game-wrap">
+      <canvas id="game" width="300" height="600"></canvas>
+      <aside>
+        <div class="info">
+          <div>Score: <span id="score">0</span></div>
+          <div>Level: <span id="level">1</span></div>
+          <div>Lines: <span id="lines">0</span></div>
+        </div>
+        <div class="controls">
+          <button id="start">Start</button>
+          <button id="pause">Pause</button>
+          <button id="reset">Reset</button>
+        </div>
+        <p class="keys">Keys: ← → (move) ↑ (rotate) ↓ (soft drop) Space (hard drop) P (pause)</p>
+      </aside>
+    </div>
+    <footer>
+      <p>Made to publish on GitHub — open <code>index.html</code> or serve the folder.</p>
+    </footer>
+  </main>
+  <script src="src/main.js" type="module"></script>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tetris</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Tetris</h1>
+    <div class="game">
+      <canvas id="playfield" width="240" height="480"></canvas>
+      <aside>
+        <div class="info">
+          <div>Score: <span id="score">0</span></div>
+          <div>Lines: <span id="lines">0</span></div>
+          <div>Level: <span id="level">0</span></div>
+        </div>
+        <div class="next">
+          <div>Next</div>
+          <canvas id="next" width="120" height="120"></canvas>
+        </div>
+        <div class="controls">
+          <div>Controls:</div>
+          <div>← → move • ↑ rotate • ↓ soft drop</div>
+          <div>Space hard drop • P pause</div>
+        </div>
+        <div class="actions">
+          <button id="start">Start</button>
+          <button id="pause">Pause</button>
+        </div>
+      </aside>
+    </div>
+    <footer>Press Start to play. Works offline — open this file in a browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
